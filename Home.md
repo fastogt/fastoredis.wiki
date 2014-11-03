@@ -162,7 +162,7 @@ But you can specify absolute path to your /fastoredis folder:
   </tr>
 </table>
 
-The following command will build 64-bit Robomongo in release mode:
+The following command will build 64-bit Fastoredis in release mode:
 
 ```
 cmake .. \
@@ -173,7 +173,7 @@ cmake .. \
 <a name="mac-explore"></a>
 #### Explore output
 
-In `target/install` you can find `Robomongo` executable.
+In `target/install` you can find `Fastoredis` executable.
 
 <a name="build-for-windows"></a>
 ## Build for Windows
@@ -194,10 +194,10 @@ $ cmake ..
 $ cmake --build . --target install --config Release
 ```
 
-We are assuming, that `target` folder is inside Robomongo project's root:
+We are assuming, that `target` folder is inside Fastoredis project's root:
 
 ```
-/robomongo
+/fastoredis
   /build
   /docs
   ...
@@ -205,11 +205,11 @@ We are assuming, that `target` folder is inside Robomongo project's root:
   ...
 ```
 
-But you can specify absolute path to your /robomongo folder:
+But you can specify absolute path to your /fastoredis folder:
 
-    $ cmake "d:\Projects\Robomongo"
+    $ cmake "d:\Projects\Fastoredis"
 
 <a name="win-explore"></a>
 #### Explore output
 
-In `target/install` you can find `Robomongo` executable.
+In `target/install` you can find `Fastoredis` executable.
