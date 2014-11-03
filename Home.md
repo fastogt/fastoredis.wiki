@@ -31,7 +31,7 @@ cmake version 2.8.10.1
 <a name="build-for-linux"></a>
 ## Build for Linux
 
-Before building Robomongo, install `libssl-dev` package on your system.
+Before building Fastoredis, install `libssl-dev` package on your system.
 
 <a name="linux-simple-build"></a>
 #### Simple build
@@ -56,7 +56,7 @@ We are assuming, that `target` folder is inside Fastoredis project's root:
   ...
 ```
 
-But you can specify absolute path to your /robomongo folder:
+But you can specify absolute path to your /fastoredis folder:
 
     $ cmake /home/mike/projects/fastoredis
 
@@ -86,7 +86,7 @@ But you can specify absolute path to your /robomongo folder:
   </tr>
 </table>
 
-The following command will build 64-bit Robomongo in release mode:
+The following command will build 64-bit Fastoredis in release mode:
 
 ```
 cmake .. \
@@ -97,7 +97,7 @@ cmake .. \
 <a name="linux-explore"></a>
 #### Explore output
 
-In `target/install` you can find `robomongo` executable.
+In `target/install` you can find `fastoredis` executable.
 
 <a name="build-for-mac"></a>
 ## Build for Mac OS X
@@ -121,7 +121,7 @@ If using a brew installed QT (or not standard  library install) do this before t
 ```export CMAKE_PREFIX_PATH=/usr/local/Cellar/qt5/VERSION(5.3.1)/lib/cmake```
 
 
-We are assuming, that `target` folder is inside Robomongo project's root:
+We are assuming, that `target` folder is inside Fastoredis project's root:
 
 ```
 /fastoredis
@@ -132,9 +132,9 @@ We are assuming, that `target` folder is inside Robomongo project's root:
   ...
 ```
 
-But you can specify absolute path to your /robomongo folder:
+But you can specify absolute path to your /fastoredis folder:
 
-    $ cmake /home/mike/projects/robomongo
+    $ cmake /home/mike/projects/fastoredis
 
 <a name="mac-cmake-arguments"></a>
 #### CMake arguments:
