@@ -18,7 +18,7 @@
 1. [CMake](http://www.cmake.org/) &mdash; cross-platform build system
 1. [Boost](http://www.boost.org/) &mdash; cross-platform library
 
-Check that `qmake`, `cmake` and `scons` are in your `PATH` variable. 
+Check that `qmake` and `cmake` are in your `PATH` variable. 
 
 ```bash
 $ qmake --version
