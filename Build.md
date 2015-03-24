@@ -190,7 +190,8 @@ To build Fastoredis, run the following commands:
 $ mkdir target
 $ cd target
 $ cmake ..
-$ cmake --build . --target install --config Release
+$ make
+$ make install
 ```
 
 We are assuming, that `target` folder is inside Fastoredis project's root:
