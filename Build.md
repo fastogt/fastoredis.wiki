@@ -30,12 +30,12 @@ cmake version 2.8.10.1
 <a name="build-for-linux"></a>
 ## Build for Linux
 
-Before building Fastoredis, install `libssl-dev` package on your system.
+Before building FastoRedis, install `libssl-dev` package on your system.
 
 <a name="linux-simple-build"></a>
 #### Simple build
 
-To build Fastoredis, run the following commands:
+To build FastoRedis, run the following commands:
 ```sh
 $ mkdir target
 $ cd target
@@ -44,7 +44,7 @@ $ make
 $ make install
 ```
 
-We are assuming, that `target` folder is inside Fastoredis project's root:
+We are assuming, that `target` folder is inside FastoRedis project's root:
 
 ```
 /fastoredis
@@ -85,7 +85,7 @@ But you can specify absolute path to your /fastoredis folder:
   </tr>
 </table>
 
-The following command will build 64-bit Fastoredis in release mode:
+The following command will build 64-bit FastoRedis in release mode:
 
 ```
 cmake .. \
@@ -104,7 +104,7 @@ In `target/install` you can find `fastoredis` executable.
 <a name="mac-simple-build"></a>
 #### Simple build
 
-To build Fastoredis, run the following commands:
+To build FastoRedis, run the following commands:
 ```sh
 $ mkdir target
 $ cd target
@@ -120,7 +120,7 @@ If using a brew installed QT (or not standard  library install) do this before t
 ```export CMAKE_PREFIX_PATH=/usr/local/Cellar/qt5/VERSION(5.3.1)/lib/cmake```
 
 
-We are assuming, that `target` folder is inside Fastoredis project's root:
+We are assuming, that `target` folder is inside FastoRedis project's root:
 
 ```
 /fastoredis
@@ -161,7 +161,7 @@ But you can specify absolute path to your /fastoredis folder:
   </tr>
 </table>
 
-The following command will build 64-bit Fastoredis in release mode:
+The following command will build 64-bit FastoRedis in release mode:
 
 ```
 cmake .. \
@@ -172,7 +172,7 @@ cmake .. \
 <a name="mac-explore"></a>
 #### Explore output
 
-In `target/install` you can find `Fastoredis` executable.
+In `target/install` you can find `FastoRedis` executable.
 
 <a name="build-for-windows"></a>
 ## Build for Windows
@@ -185,7 +185,7 @@ In `target/install` you can find `Fastoredis` executable.
 
 #### Simple build
 
-To build Fastoredis, run the following commands:
+To build FastoRedis, run the following commands from msys environment:
 ```sh
 $ mkdir target
 $ cd target
@@ -194,7 +194,7 @@ $ make
 $ make install
 ```
 
-We are assuming, that `target` folder is inside Fastoredis project's root:
+We are assuming, that `target` folder is inside FastoRedis project's root:
 
 ```
 /fastoredis
@@ -207,9 +207,9 @@ We are assuming, that `target` folder is inside Fastoredis project's root:
 
 But you can specify absolute path to your /fastoredis folder:
 
-    $ cmake "d:\Projects\Fastoredis"
+    $ cmake "d:\Projects\FastoRedis"
 
 <a name="win-explore"></a>
 #### Explore output
 
-In `target/install` you can find `Fastoredis` executable.
+In `target/install` you can find `FastoRedis` executable.
