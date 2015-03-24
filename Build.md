@@ -16,7 +16,6 @@
 
 1. [Qt 5](http://qt-project.org) &mdash; cross-platform application and UI framework. We recommend Qt 5.2 and above.
 1. [CMake](http://www.cmake.org/) &mdash; cross-platform build system
-1. [Boost](http://www.boost.org/) &mdash; cross-platform library
 
 Check that `qmake` and `cmake` are in your `PATH` variable. 
 
